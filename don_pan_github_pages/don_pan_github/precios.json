@@ -1,0 +1,12 @@
+{
+  "products": [
+    {"id":"pan","name":"Pan común","price":2300,"unit":"kg","decimal":true},
+    {"id":"peseto","name":"Pan de peseto","price":6200,"unit":"kg","decimal":true},
+    {"id":"facturas","name":"Facturas","price":5200,"unit":"docena","decimal":true},
+    {"id":"tortas","name":"Tortas","price":2700,"unit":"docena","decimal":true},
+    {"id":"prepizzas","name":"Prepizzas","price":3000,"unit":"paquete x 4","decimal":false},
+    {"id":"pizzetas","name":"Pizzetas","price":2900,"unit":"paquete x 4","decimal":false},
+    {"id":"tostadas","name":"Tostadas comunes","price":3100,"unit":"paquete","decimal":false},
+    {"id":"pan-rallado","name":"Pan rallado","price":2950,"unit":"kg","decimal":true}
+  ]
+}
