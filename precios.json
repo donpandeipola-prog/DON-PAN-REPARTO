@@ -23,7 +23,7 @@
     },
     {
       "id": "peseto",
-      "name": "Pan de peseto",
+      "name": "Pan de peceto",
       "price": 6200,
       "unit": "kg",
       "decimal": true
@@ -47,6 +47,13 @@
       "name": "Tostadas comunes",
       "price": 3100,
       "unit": "paquete",
+      "decimal": false
+    },
+    {
+      "id": "pan-rebanado",
+      "name": "Pan rebanado",
+      "price": 2100,
+      "unit": "unidad",
       "decimal": false
     },
     {
